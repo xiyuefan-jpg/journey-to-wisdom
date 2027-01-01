@@ -1,0 +1,1 @@
+function e(e){return typeof e==`number`?`${e}px`:e}export{e as t};

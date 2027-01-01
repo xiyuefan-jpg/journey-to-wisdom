@@ -1,0 +1,1 @@
+import{mt as e,ut as t}from"./Follow-DSR8deq4.js";var n=e(t(),1);function r(){let e=(0,n.useRef)(!1);return t=>async(...n)=>{if(!e.current){e.current=!0;try{await t(...n)}finally{e.current=!1}}}}export{r as t};
